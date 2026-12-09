@@ -1,20 +1,20 @@
 {
-  "name": "wink_sdk_extranet_property_register",
-  "package": "wink_sdk_extranet_property_register",
-  "version": "1.0.0",
-  "title": "مكتبة wink_sdk_extranet_property_register — مكتبة wink_sdk_extranet_property_register للغة APL للغة APL",
-  "description": "مكتبة wink_sdk_extranet_property_register للغة APL. كلمات عربية للغة APL تلف حزمة wink_sdk_extranet_property_register.",
-  "entry": "wink_sdk_extranet_property_register_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wink_sdk_extranet_property_register"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wink_sdk_extranet_property_register"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wink_sdk_extranet_property_register"
+ "name": "wink_sdk_extranet_property_register",
+ "package": "wink_sdk_extranet_property_register",
+ "version": "1.0.0",
+ "title": "مكتبة wink_sdk_extranet_property_register للغة APL",
+ "description": "مكتبة wink_sdk_extranet_property_register للغة APL. كلمات عربية للغة APL تلف حزمة wink_sdk_extranet_property_register.",
+ "entry": "wink_sdk_extranet_property_register_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wink_sdk_extranet_property_register"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wink_sdk_extranet_property_register"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wink_sdk_extranet_property_register"
 }
